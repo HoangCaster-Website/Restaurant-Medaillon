@@ -250,7 +250,7 @@ h1, h2, h3 {
   margin-bottom: clamp(2.65rem, 6vw, 5.5rem);
 }
 
-.restaurant-intro h2, .menus h2 {
+.restaurant-intro h2, .dishes h2, .menus h2, .contact h2 {
   font-size: clamp(2.4rem, 5.05vw, 4.55rem);
   letter-spacing: -.048em;
 }
@@ -301,11 +301,90 @@ h1, h2, h3 {
   object-position: 50% 57%;
 }
 
-.menus {
-  padding-block: clamp(3.5rem, 7.8vw, 7.5rem);
+.dishes, .menus {
   background: var(--paper);
   color: var(--ink);
   color-scheme: light;
+}
+
+.dishes {
+  padding-block: clamp(3.5rem, 7.8vw, 7.5rem) clamp(3rem, 6vw, 5.75rem);
+}
+
+.dishes-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .6rem 2rem;
+  margin-bottom: clamp(1.4rem, 3.5vw, 2.8rem);
+}
+
+.dishes-heading p {
+  color: #655144;
+  font-size: .875rem;
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.8rem, 2vw, 1.65rem);
+}
+
+.dish-card {
+  position: relative;
+  border: 1px solid #3c2a20;
+  background: #1d1713;
+  color: var(--light);
+  box-shadow: 0 .7rem 1.5rem #49281818;
+}
+
+.dish-photo {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #302019;
+}
+
+.dish-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dish-copy {
+  padding: clamp(1.1rem, 2.1vw, 1.85rem);
+  border-top: 1px solid #815537;
+}
+
+.dish-copy h3 {
+  margin-bottom: .6rem;
+  font-size: clamp(1.38rem, 2.2vw, 2.04rem);
+  letter-spacing: -.035em;
+}
+
+.dish-copy p:not(.dish-price) {
+  color: var(--muted);
+}
+
+.dish-price {
+  position: absolute;
+  top: .85rem;
+  right: .85rem;
+  padding: .35rem .7rem;
+  border: 1px solid #ffdaac;
+  background: var(--gold);
+  color: var(--ink);
+  font-size: .9rem;
+  font-weight: 750;
+}
+
+.menus {
+  padding-bottom: clamp(3.5rem, 7.8vw, 7.5rem);
+}
+
+.menus > .shell {
+  padding-top: clamp(2rem, 4.2vw, 3.8rem);
+  border-top: 1px solid #cbb8a4;
 }
 
 .menus h2 {
@@ -322,13 +401,33 @@ h1, h2, h3 {
 }
 
 .menu-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   padding: clamp(1.5rem, 3.6vw, 3.15rem);
-  background: var(--dark);
+  border: 1px solid #614331;
+  background: radial-gradient(ellipse at top right, #422919, #181411 78%);
   color: var(--light);
   color-scheme: dark;
+}
+
+.menu-card::before {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 37%;
+  height: 2px;
+  background: var(--accent);
+  content: "";
+}
+
+.menu-card + .menu-card {
+  background: radial-gradient(ellipse at top right, #533724, #1b1511 78%);
+}
+
+.menu-card + .menu-card::before {
+  background: var(--gold);
 }
 
 .menu-label {
@@ -369,7 +468,89 @@ h1, h2, h3 {
   font-size: .9375rem;
 }
 
+.contact {
+  padding-block: clamp(3.5rem, 7vw, 7rem);
+}
+
+.contact h2 {
+  margin-bottom: clamp(1.5rem, 3.25vw, 2.9rem);
+  text-wrap: balance;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.contact-card {
+  padding: clamp(1.3rem, 3.1vw, 2.65rem);
+  border: 1px solid #674a37;
+  background: radial-gradient(ellipse at top right, #36251c, var(--panel) 73%);
+}
+
+.contact-card h3 {
+  margin-bottom: 1.15rem;
+  color: var(--gold);
+  font-size: clamp(1.45rem, 2.65vw, 2.3rem);
+  letter-spacing: -.027em;
+}
+
+.contact-card address {
+  font-style: normal;
+}
+
+.contact-links {
+  display: grid;
+  gap: .1rem;
+  margin: .85rem 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-links a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  text-decoration-color: #ad886f;
+  text-underline-offset: .25em;
+}
+
+.contact-links a:hover {
+  color: var(--gold);
+}
+
+.hours-list, .hours-list dd {
+  margin: 0;
+}
+
+.hours-list > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .3rem 1rem;
+  padding-block: .95rem;
+  border-top: 1px solid #674a37;
+}
+
+.hours-list dt {
+  font-weight: 650;
+}
+
+.hours-list dd {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.hours-list dd p {
+  white-space: nowrap;
+}
+
 .site-footer {
+  border-top: 1px solid #ffffff24;
   background: #0e0d0c;
 }
 
@@ -426,7 +607,7 @@ h1, h2, h3 {
     font-size: .875rem;
   }
 
-  .restaurant-intro, .menu-grid {
+  .restaurant-intro, .dish-grid, .menu-grid, .contact-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -455,11 +636,19 @@ h1, h2, h3 {
     grid-column: 1 / -1;
     aspect-ratio: 1.46;
   }
+
+  .dish-photo {
+    aspect-ratio: 1.45;
+  }
 }
 
 @media (max-width: 480px) {
   .brand-name {
     display: none;
+  }
+
+  .nav-links {
+    column-gap: .5rem;
   }
 
   .nav-links a {
@@ -494,11 +683,12 @@ h1, h2, h3 {
     animation: rise-in .7s cubic-bezier(.2, .65, .3, 1) var(--enter-delay, 0s) backwards;
   }
 
-  .restaurant-copy, .gallery-grid img:nth-child(2), .menu-card + .menu-card {
+  .restaurant-copy, .gallery-grid img:nth-child(2), .dish-card:nth-child(2),
+  .menu-card + .menu-card, .contact-card + .contact-card {
     --enter-delay: .1s;
   }
 
-  .gallery-grid img:nth-child(3) {
+  .gallery-grid img:nth-child(3), .dish-card:nth-child(3) {
     --enter-delay: .19s;
   }
 
@@ -510,6 +700,20 @@ h1, h2, h3 {
   .gallery-title.reveal-visible::after {
     transform-origin: left;
     animation: gallery-line-in .8s cubic-bezier(.2, .65, .3, 1) .12s backwards;
+  }
+
+  .dish-card.reveal-visible .dish-photo img {
+    animation: dish-photo-in 1.2s cubic-bezier(.2, .65, .3, 1) var(--enter-delay, 0s) backwards;
+  }
+
+  .dish-card.reveal-visible .dish-price {
+    --enter-y: -.6rem;
+    animation: rise-in .55s cubic-bezier(.2, .65, .3, 1) calc(var(--enter-delay, 0s) + .22s) backwards;
+  }
+
+  .menu-card.reveal-visible::before {
+    transform-origin: left;
+    animation: gallery-line-in .65s cubic-bezier(.2, .65, .3, 1) var(--enter-delay, 0s) backwards;
   }
 }
 
@@ -534,6 +738,14 @@ h1, h2, h3 {
 
   .button:active {
     translate: 0 0;
+  }
+
+  .dish-photo img {
+    transition: scale .42s ease;
+  }
+
+  .dish-card:hover .dish-photo img {
+    scale: 1.055;
   }
 }
 
@@ -575,6 +787,12 @@ h1, h2, h3 {
 @keyframes gallery-line-in {
   from {
     transform: scaleX(0);
+  }
+}
+
+@keyframes dish-photo-in {
+  from {
+    transform: scale(1.13);
   }
 }
 

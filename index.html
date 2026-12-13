@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Restaurant Medaillon – deutsche Küche und Grillspezialitäten. Lernen Sie unser Restaurant kennen und entdecken Sie unsere Speisekarten.">
+  <meta name="description" content="Restaurant Medaillon in Soltau – deutsche Küche und Grillspezialitäten. Entdecken Sie unsere Speisekarten, Öffnungszeiten und Anfahrt.">
   <meta name="theme-color" content="#11100f">
-  <title>Restaurant Medaillon | Deutsche Küche &amp; Grillspezialitäten</title>
+  <title>Restaurant Medaillon in Soltau | Deutsche Küche &amp; Grillspezialitäten</title>
   <link rel="icon" href="./assets/medaillon-logo.png" type="image/png">
   <link rel="stylesheet" href="./styles.css">
   <script src="./motion.js" defer></script>
@@ -23,7 +23,8 @@
         <ul class="nav-links">
           <li><a href="#restaurant">Restaurant</a></li>
           <li><a href="#einblicke">Einblicke</a></li>
-          <li><a href="#speisekarten">Speisekarten</a></li>
+          <li><a href="#speisekarten">Menü</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
         </ul>
       </nav>
     </div>
@@ -73,6 +74,47 @@
       </div>
     </section>
 
+    <section class="dishes" aria-labelledby="dishes-title">
+      <div class="shell">
+        <div class="dishes-heading" data-reveal>
+          <h2 id="dishes-title">Aus der Speisekarte</h2>
+          <p>KI-generierte Serviervorschläge</p>
+        </div>
+        <div class="dish-grid">
+          <article class="dish-card" aria-labelledby="schnitzel-title" data-reveal>
+            <div class="dish-photo">
+              <img src="./assets/jaegerschnitzel.webp" width="900" height="675" alt="Jägerschnitzel mit Champignonrahmsauce und Pommes" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-copy">
+              <h3 id="schnitzel-title">Jägerschnitzel</h3>
+              <p class="dish-price">18,90&nbsp;€</p>
+              <p>Paniertes Schweineschnitzel mit Champignonrahmsauce und knusprigen Pommes.</p>
+            </div>
+          </article>
+          <article class="dish-card" aria-labelledby="ribs-title" data-reveal>
+            <div class="dish-photo">
+              <img src="./assets/bbq-spareribs.webp" width="900" height="675" alt="Glasierte BBQ-Spareribs mit knusprigen Pommes" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-copy">
+              <h3 id="ribs-title">Medaillon BBQ-Spareribs</h3>
+              <p class="dish-price">19,50&nbsp;€</p>
+              <p>Zarte Spareribs mit hausgemachter BBQ-Sauce und knusprigen Pommes.</p>
+            </div>
+          </article>
+          <article class="dish-card" aria-labelledby="salmon-title" data-reveal>
+            <div class="dish-photo">
+              <img src="./assets/lachsfilet.webp" width="900" height="675" alt="Gegrilltes Lachsfilet mit Gemüse, Bratkartoffeln und Sauce hollandaise" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-copy">
+              <h3 id="salmon-title">Gegrilltes Lachsfilet</h3>
+              <p class="dish-price">23,90&nbsp;€</p>
+              <p>Norwegisches Lachsfilet mit Saisongemüse, hausgemachten Bratkartoffeln und Sauce hollandaise.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="menus" id="speisekarten" aria-labelledby="menus-title">
       <div class="shell">
         <h2 id="menus-title" data-reveal>Unsere Speisekarten</h2>
@@ -92,6 +134,42 @@
             Bei der nächsten Ausgabe nur die PDF-Datei austauschen. -->
             <p class="menu-status">Die Mittagskarte folgt.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt" aria-labelledby="contact-title">
+      <div class="shell">
+        <h2 id="contact-title" data-reveal>Kontakt &amp; Öffnungszeiten</h2>
+        <div class="contact-grid">
+          <div class="contact-card" data-reveal>
+            <h3>Restaurant Medaillon</h3>
+            <address>
+              <p>Poststraße 10<br>29614 Soltau</p>
+              <ul class="contact-links">
+                <li><a href="tel:+495191606211">05191 606211</a></li>
+                <li><a href="mailto:medaillonsoltau@gmail.com">medaillonsoltau@gmail.com</a></li>
+                <li><a href="https://www.instagram.com/_restaurant_medaillon_/" target="_blank" rel="noopener">Instagram</a></li>
+              </ul>
+            </address>
+            <a class="button button-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Poststra%C3%9Fe%2010%2C%2029614%20Soltau" target="_blank" rel="noopener">Route planen</a>
+          </div>
+          <div class="contact-card" data-reveal>
+            <h3>Öffnungszeiten</h3>
+            <dl class="hours-list">
+              <div>
+                <dt>Montag</dt>
+                <dd>Geschlossen</dd>
+              </div>
+              <div>
+                <dt>Dienstag bis Sonntag</dt>
+                <dd>
+                  <p><time datetime="11:30">11:30</time>–<time datetime="14:30">14:30</time> Uhr</p>
+                  <p><time datetime="17:30">17:30</time>–<time datetime="22:00">22:00</time> Uhr</p>
+                </dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
