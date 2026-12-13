@@ -467,6 +467,117 @@ h1, h2, h3 {
   }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .hero-photo img {
+    animation: hero-photo-in 1.6s cubic-bezier(.2, .65, .3, 1) backwards;
+  }
+
+  .hero-mark {
+    animation: hero-logo-in .84s cubic-bezier(.2, .65, .3, 1) .1s backwards;
+  }
+
+  .hero h1 {
+    --enter-y: 1.05rem;
+    animation: rise-in .75s cubic-bezier(.2, .65, .3, 1) .24s backwards;
+  }
+
+  .hero-heading .button:not(:focus-visible) {
+    --enter-y: .8rem;
+    animation: rise-in .6s cubic-bezier(.2, .65, .3, 1) .43s backwards;
+  }
+
+  .reveal-pending:not(:focus-within) {
+    opacity: 0;
+  }
+
+  .reveal-visible:not(:focus-within) {
+    animation: rise-in .7s cubic-bezier(.2, .65, .3, 1) var(--enter-delay, 0s) backwards;
+  }
+
+  .restaurant-copy, .gallery-grid img:nth-child(2), .menu-card + .menu-card {
+    --enter-delay: .1s;
+  }
+
+  .gallery-grid img:nth-child(3) {
+    --enter-delay: .19s;
+  }
+
+  [data-reveal="photo"].reveal-visible {
+    animation-name: gallery-photo-in;
+    animation-duration: .8s;
+  }
+
+  .gallery-title.reveal-visible::after {
+    transform-origin: left;
+    animation: gallery-line-in .8s cubic-bezier(.2, .65, .3, 1) .12s backwards;
+  }
+}
+
+@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+  .restaurant-intro h2 {
+    --enter-x: -.9rem;
+  }
+
+  .restaurant-copy {
+    --enter-x: .9rem;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .button {
+    transition: background-color .15s ease, translate .18s ease;
+  }
+
+  .button:hover {
+    translate: 0 -2px;
+  }
+
+  .button:active {
+    translate: 0 0;
+  }
+}
+
+@keyframes hero-photo-in {
+  from {
+    opacity: .45;
+    transform: scale(1.07);
+  }
+}
+
+@keyframes hero-logo-in {
+  from {
+    opacity: 0;
+    transform: translateY(.5rem) scale(.93);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translate(var(--enter-x, 0), var(--enter-y, 1.25rem));
+  }
+}
+
+@keyframes gallery-photo-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 12% 0);
+    transform: translateY(.9rem) scale(.985);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+    transform: none;
+  }
+}
+
+@keyframes gallery-line-in {
+  from {
+    transform: scaleX(0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
