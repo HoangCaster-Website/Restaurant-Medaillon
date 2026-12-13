@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Restaurant Medaillon – deutsche Küche und Grillspezialitäten. Lernen Sie unser Restaurant kennen und entdecken Sie unsere Speisekarten.">
+  <meta name="theme-color" content="#11100f">
+  <title>Restaurant Medaillon | Deutsche Küche &amp; Grillspezialitäten</title>
+  <link rel="icon" href="./assets/medaillon-logo.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./motion.js" defer></script>
+</head>
+<body id="start">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#start" aria-label="Restaurant Medaillon – Startseite">
+        <img class="brand-mark" src="./assets/medaillon-logo.png" alt="" width="315" height="308">
+        <span class="brand-name" aria-hidden="true">Medaillon</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-links">
+          <li><a href="#restaurant">Restaurant</a></li>
+          <li><a href="#einblicke">Einblicke</a></li>
+          <li><a href="#speisekarten">Speisekarten</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" aria-labelledby="hero-title">
+      <figure class="hero-photo">
+        <img
+          src="./assets/restaurant-innenraum.webp"
+          srcset="./assets/restaurant-innenraum-klein.webp 760w, ./assets/restaurant-innenraum.webp 1440w"
+          sizes="100vw"
+          width="1440" height="1080"
+          alt="Blick in das Restaurant Medaillon mit gedeckten Tischen und beleuchteter Bar"
+          fetchpriority="high">
+      </figure>
+      <div class="shell hero-content">
+        <img class="brand-mark hero-mark" src="./assets/medaillon-logo.png" alt="" width="315" height="308">
+        <div class="hero-heading">
+          <h1 id="hero-title"><span class="hero-label">Restaurant</span> Medaillon</h1>
+          <a class="button button-primary" href="#speisekarten">Speisekarten entdecken</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="restaurant" id="restaurant" aria-labelledby="restaurant-title">
+      <div class="shell">
+        <div class="restaurant-intro">
+          <h2 id="restaurant-title" data-reveal>Deutsche Küche <span>&amp; Grillspezialitäten</span></h2>
+          <div class="restaurant-copy" data-reveal>
+            <p>Willkommen im Restaurant Medaillon. Bei uns kommen Klassiker der deutschen Küche und Spezialitäten vom Grill auf den Tisch, vom Schnitzel und Steak bis zur Grillplatte zum Teilen.</p>
+            <p>Nehmen Sie Platz in unserem gemütlichen Gastraum, ob zum Mittagessen oder für einen Abend mit Familie und Freunden.</p>
+          </div>
+        </div>
+
+        <div class="gallery" id="einblicke">
+          <h3 class="gallery-title" data-reveal>Einblicke ins Restaurant</h3>
+          <div class="gallery-grid">
+            <img class="gallery-feature" data-reveal="photo" src="./assets/gedeckte-tische.webp" width="1120" height="840"
+                 alt="Gedeckte Tische mit Stoffservietten und roter Lichtschrift im Hintergrund" loading="lazy" decoding="async">
+            <img data-reveal="photo" src="./assets/restaurant-bar.webp" width="650" height="867"
+                 alt="Die Bar mit grünen Fliesen, beleuchteten Regalen und Holzboden" loading="lazy" decoding="async">
+            <img data-reveal="photo" src="./assets/gastraum.webp" width="650" height="867"
+                 alt="Sitzplätze im Gastraum an großen Fenstern" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menus" id="speisekarten" aria-labelledby="menus-title">
+      <div class="shell">
+        <h2 id="menus-title" data-reveal>Unsere Speisekarten</h2>
+        <div class="menu-grid">
+          <article class="menu-card" aria-labelledby="main-menu-title" data-reveal>
+            <p class="menu-label">Ganzjährig</p>
+            <h3 id="main-menu-title">Speisekarte</h3>
+            <p>Deutsche Klassiker, Steaks und Grillplatten sowie unsere Getränke.</p>
+            <a class="button button-primary" href="./speisekarte-2027-a4.pdf" target="_blank" rel="noopener">Speisekarte öffnen <span class="file-type">PDF</span></a>
+          </article>
+          <article class="menu-card" id="mittagskarte" aria-labelledby="lunch-menu-title" data-reveal>
+            <p class="menu-label">Wechselt alle vier Monate</p>
+            <h3 id="lunch-menu-title">Mittagskarte</h3>
+            <p>Eine wechselnde Auswahl für die Mittagspause.</p>
+            <!-- Sobald mittagskarte.pdf vorliegt, die Statuszeile durch diesen Link ersetzen:
+            <a class="menu-status" href="./mittagskarte.pdf" target="_blank" rel="noopener">Mittagskarte öffnen (PDF)</a>
+            Bei der nächsten Ausgabe nur die PDF-Datei austauschen. -->
+            <p class="menu-status">Die Mittagskarte folgt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Restaurant Medaillon</p>
+      <a href="#start">Nach oben</a>
+    </div>
+  </footer>
+</body>
+</html>
