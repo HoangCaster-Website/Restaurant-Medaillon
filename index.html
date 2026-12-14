@@ -6,7 +6,7 @@
   <meta name="description" content="Restaurant Medaillon in Soltau – deutsche Küche und Grillspezialitäten. Entdecken Sie unsere Speisekarten, Öffnungszeiten und Anfahrt.">
   <meta name="theme-color" content="#11100f">
   <title>Restaurant Medaillon in Soltau | Deutsche Küche &amp; Grillspezialitäten</title>
-  <link rel="icon" href="./assets/medaillon-logo.png" type="image/png">
+  <link rel="icon" href="./assets/medaillon-logo-original.webp" type="image/webp">
   <link rel="stylesheet" href="./styles.css">
   <script src="./motion.js" defer></script>
 </head>
@@ -16,7 +16,7 @@
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#start" aria-label="Restaurant Medaillon – Startseite">
-        <img class="brand-mark" src="./assets/medaillon-logo.png" alt="" width="315" height="308">
+        <img class="brand-mark" src="./assets/medaillon-logo-original.webp" alt="" width="720" height="720">
         <span class="brand-name" aria-hidden="true">Medaillon</span>
       </a>
       <nav aria-label="Hauptnavigation">
@@ -42,11 +42,10 @@
           fetchpriority="high">
       </figure>
       <div class="shell hero-content">
-        <img class="brand-mark hero-mark" src="./assets/medaillon-logo.png" alt="" width="315" height="308">
-        <div class="hero-heading">
-          <h1 id="hero-title"><span class="hero-label">Restaurant</span> Medaillon</h1>
-          <a class="button button-primary" href="#speisekarten">Speisekarten entdecken</a>
-        </div>
+        <h1 id="hero-title">
+          <img class="brand-mark hero-mark" src="./assets/medaillon-logo-original.webp" alt="Restaurant Medaillon" width="720" height="720">
+        </h1>
+        <a class="button button-primary" href="#speisekarten">Speisekarten entdecken</a>
       </div>
     </section>
 
@@ -69,6 +68,8 @@
                  alt="Die Bar mit grünen Fliesen, beleuchteten Regalen und Holzboden" loading="lazy" decoding="async">
             <img data-reveal="photo" src="./assets/gastraum.webp" width="650" height="867"
                  alt="Sitzplätze im Gastraum an großen Fenstern" loading="lazy" decoding="async">
+            <img class="gallery-hall" data-reveal="photo" src="./assets/restaurant-saal.webp" width="1200" height="900"
+                 alt="Festlich gedeckte Tische im Gastraum des Restaurants Medaillon" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
@@ -78,37 +79,33 @@
       <div class="shell">
         <div class="dishes-heading" data-reveal>
           <h2 id="dishes-title">Aus der Speisekarte</h2>
-          <p>KI-generierte Serviervorschläge</p>
         </div>
         <div class="dish-grid">
-          <article class="dish-card" aria-labelledby="schnitzel-title" data-reveal>
+          <article class="dish-card" aria-labelledby="salmon-title" data-reveal>
             <div class="dish-photo">
-              <img src="./assets/jaegerschnitzel.webp" width="900" height="675" alt="Jägerschnitzel mit Champignonrahmsauce und Pommes" loading="lazy" decoding="async">
+              <img src="./assets/lachsfilet-restaurant.webp" width="960" height="720" alt="" loading="lazy" decoding="async">
             </div>
             <div class="dish-copy">
-              <h3 id="schnitzel-title">Jägerschnitzel</h3>
-              <p class="dish-price">18,90&nbsp;€</p>
-              <p>Paniertes Schweineschnitzel mit Champignonrahmsauce und knusprigen Pommes.</p>
+              <h3 id="salmon-title">Gegrilltes Lachsfilet</h3>
+              <p>Zartes norwegisches Lachsfilet mit frischem Saisongemüse, hausgemachten Bratkartoffeln und Hollandaisesauce.</p>
+            </div>
+          </article>
+          <article class="dish-card" aria-labelledby="pork-title" data-reveal>
+            <div class="dish-photo">
+              <img src="./assets/schweinemedaillons.webp" width="960" height="720" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="dish-copy">
+              <h3 id="pork-title">Schweinemedaillons Pfanne</h3>
+              <p>Drei gegrillte Schweinefilets mit Hollandaisesauce, frischem Saisongemüse und hausgemachten Bratkartoffeln. In der heißen Pfanne serviert.</p>
             </div>
           </article>
           <article class="dish-card" aria-labelledby="ribs-title" data-reveal>
             <div class="dish-photo">
-              <img src="./assets/bbq-spareribs.webp" width="900" height="675" alt="Glasierte BBQ-Spareribs mit knusprigen Pommes" loading="lazy" decoding="async">
+              <img src="./assets/spareribs-restaurant.webp" width="960" height="640" alt="" loading="lazy" decoding="async">
             </div>
             <div class="dish-copy">
-              <h3 id="ribs-title">Medaillon BBQ-Spareribs</h3>
-              <p class="dish-price">19,50&nbsp;€</p>
-              <p>Zarte Spareribs mit hausgemachter BBQ-Sauce und knusprigen Pommes.</p>
-            </div>
-          </article>
-          <article class="dish-card" aria-labelledby="salmon-title" data-reveal>
-            <div class="dish-photo">
-              <img src="./assets/lachsfilet.webp" width="900" height="675" alt="Gegrilltes Lachsfilet mit Gemüse, Bratkartoffeln und Sauce hollandaise" loading="lazy" decoding="async">
-            </div>
-            <div class="dish-copy">
-              <h3 id="salmon-title">Gegrilltes Lachsfilet</h3>
-              <p class="dish-price">23,90&nbsp;€</p>
-              <p>Norwegisches Lachsfilet mit Saisongemüse, hausgemachten Bratkartoffeln und Sauce hollandaise.</p>
+              <h3 id="ribs-title">Medaillon BBQ – Spare Ribs</h3>
+              <p>Zarte, saftige Spareribs mit hausgemachter BBQ-Sauce, dazu Crunchy Frites.</p>
             </div>
           </article>
         </div>
@@ -141,6 +138,10 @@
     <section class="contact" id="kontakt" aria-labelledby="contact-title">
       <div class="shell">
         <h2 id="contact-title" data-reveal>Kontakt &amp; Öffnungszeiten</h2>
+        <div class="reservation" data-reveal>
+          <p>Reservierungen nur telefonisch.</p>
+          <a class="button button-primary" href="tel:+495191606211">Jetzt anrufen</a>
+        </div>
         <div class="contact-grid">
           <div class="contact-card" data-reveal>
             <h3>Restaurant Medaillon</h3>
