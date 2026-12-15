@@ -107,7 +107,8 @@ h1, h2, h3 {
 .brand-mark {
   width: 2.45rem;
   height: auto;
-  border-radius: 50%;
+  /* Follow the off-center rim in the source image. */
+  clip-path: ellipse(45.1% 43.9% at 49.4% 48.7%);
 }
 
 .brand-name {
